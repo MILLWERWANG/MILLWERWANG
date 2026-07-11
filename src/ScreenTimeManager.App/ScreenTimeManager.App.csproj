@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon />
+    <!-- 讓此專案在非 Windows 平台上也能被 dotnet build/restore 解析，
+         但實際執行仍必須在 Windows 上（WPF、NotifyIcon、Session 事件皆為 Windows 專屬 API）。 -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>ScreenTimeManager.App</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScreenTimeManager.Core\ScreenTimeManager.Core.csproj" />
+  </ItemGroup>
+
+</Project>
